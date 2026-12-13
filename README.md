@@ -1,25 +1,26 @@
+# Hydration Tracker App
 
+A Flutter app that tracks how much water you drink against a daily goal.
 
-# Hydration Tracker App | تطبيق متابعة شرب الماء
-تطبيق هاتف ذكي مطوّر باستخدام إطار العمل Flutter لمتابعة وتنظيم معدل شرب الماء اليومي، ومساعدة المستخدمين على الحفاظ على ترطيب أجسامهم والوصول لأهدافهم الصحية اليومية بسهولة.
+## What it does
 
-نظرة عامة
-يقدم التطبيق واجهة بسيطة وعملية تتيح للمستخدم تحديد هدفه اليومي من المياه، وتسجيل الكميات التي يشربها على مدار اليوم بضغطة زر واحدة، مع عرض نسبة الإنجاز اللحظية وتنبيهات دورية للتذكير بشرب الماء.
+- Set a daily goal with a slider, from 1 to 10 liters
+- Add 0.25 L or 0.5 L at a time; the total stops at 10 liters
+- A report screen shows the progress ring, the percentage, how much is left, and a short message that changes when you pass half of the goal and when you reach it
+- Reset the counter to start a new day
 
-المميزات الرئيسية
-تتبع الاستهلاك اليومي: تسجيل كميات المياه المستهلكة خلال اليوم وحساب الكمية المتبقية للوصول للهدف.
+## Stack
 
-تحديد الهدف اليومي: إمكانية ضبط وتخصيص الهدف اليومي من المياه (بالمليلتر أو الأكواب) حسب احتياج المستخدم.
+- Flutter and Dart, Material dark theme
+- `setState` for state, no packages beyond `cupertino_icons`
 
-مؤشر تقدم تفاعلي: عرض نسبة الإنجاز اليومية بشكل بصري واضح لتشجيع الاستمرارية.
+## Run locally
 
-سجل الاستهلاك اليومي: عرض تفاصيل أوقات وكميات المياه التي تم تسجيلها خلال اليوم مع إمكانية التعديل أو الحذف.
+```bash
+flutter pub get
+flutter run
+```
 
-إعادة ضبط تلقائية أو يدوية: إمكانية تصفير العداد لبدء يوم جديد بسهولة.
+## Note
 
-التقنيات والأدوات المستخدمة
-تطوير التطبيق: Flutter & Dart
-
-إدارة الحالة (State Management): StatefulWidget / Provider
-
-تصميم الواجهة: Material Design بواجهة متجاوبة تعمل على أجهزة Android و iOS.
+Progress is kept in memory only. Closing the app resets it, and there is no storage or account.
