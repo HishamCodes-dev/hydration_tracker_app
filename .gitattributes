@@ -8,3 +8,5 @@ linux/** linguist-vendored
 macos/** linguist-vendored
 web/** linguist-vendored
 windows/** linguist-vendored
+*.iml linguist-vendored
+**/*.g.dart linguist-generated
